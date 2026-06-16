@@ -1,0 +1,8 @@
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_001.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_002.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_003.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_004.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_005.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_006.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_007.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_驯化选择/audio/chunk_008.mp3'

@@ -1,0 +1,6 @@
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_001.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_002.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_003.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_004.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_005.mp3'
+file 'C:/Users/XC/OneDrive/文档/test/output_人品怎么选/audio/chunk_006.mp3'

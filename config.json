@@ -1,0 +1,47 @@
+{
+  "max_chars": 299,
+  "soft_min_chars": 240,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "background": "#000000",
+    "fps": 30,
+    "output": "output/final.mp4"
+  },
+  "image": {
+    "path": "D:/xwechat_files/wxid_i6qlg7c1x7ou22_7820/temp/RWTemp/2026-06/9e20f478899dc29eb19741386f9343c8/39d8246c6b83fbcd8ffff207d1b826cf.jpg",
+    "width": 430,
+    "x": "center",
+    "y": 80
+  },
+  "subtitle": {
+    "font": "Microsoft YaHei",
+    "font_size": 80,
+    "color": "&H00FFFFFF",
+    "outline_color": "&H00000000",
+    "outline": 3,
+    "shadow": 0,
+    "position_x": 960,
+    "position_y": 800,
+    "max_chars_per_line": 22,
+    "max_lines": 1,
+    "max_chars_per_caption": 22,
+    "min_duration": 1.1
+  },
+  "tts": {
+    "url": "https://api.milorapart.top/apis/mbAIscvip",
+    "api_key": "mk_06941dfa614244aa01babc79988f992d",
+    "format": "mp3",
+    "speed": "0",
+    "verify_ssl": false
+  },
+  "paths": {
+    "script": "script.txt",
+    "chunks": "output/chunks.json",
+    "audio_dir": "output/audio",
+    "concat_audio": "output/tts_merged.mp3",
+    "scene": "output/scene.png",
+    "subtitles": "output/subtitles.ass",
+    "upload_response": "output/upload_response.json"
+  }
+}
